@@ -12,6 +12,7 @@ Propostas de projetos práticos para aprender Linux em casa, usando hardware sim
 - [Automação residencial](./automacao-residencial.md) — controlar luzes, tomadas e sensores de casa com Home Assistant, Node-RED e MQTT.
 - [Servidor de mídia](./servidor-midia.md) — centralizar filmes, séries e músicas com Jellyfin.
 - [Backup automatizado](./backup-automatizado.md) — rotina de backup incremental e criptografado com Restic/Borg + systemd timers.
+- [Stack de dados com Docker Compose](./stack-dados/README.md) — Postgres + Grafana provisionado (painel de ciclos/hora) em um comando; exercício executado e validado.
 
 ## Avançado
 

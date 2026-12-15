@@ -1,0 +1,20 @@
+apiVersion: 1
+
+# Apaga o "Producao" antigo antes de recriar. Sem isso, um volume grafana-data
+# de um lab anterior (datasource criado sem uid) faz a provisão falhar com
+# "data source not found", e o Grafana entra em loop de reinício.
+deleteDatasources:
+  - name: Producao
+    orgId: 1
+
+datasources:
+  - name: Producao
+    uid: producao
+    type: postgres
+    url: db:5432
+    user: $POSTGRES_USER
+    secureJsonData:
+      password: $POSTGRES_PASSWORD
+    jsonData:
+      database: $POSTGRES_DB
+      sslmode: disable
